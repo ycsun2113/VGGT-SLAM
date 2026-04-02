@@ -8,6 +8,9 @@ perception_models/
 sam3/
 third_party/
 
+# Ignore outputs
+outputs/
+
 # Ignore setup files from VSCode and Pycharm
 .vscode/
 .idea/
