@@ -8,6 +8,8 @@ perception_models/
 sam3/
 third_party/
 keyframes/
+apartment/
+apartment.zip
 
 # Ignore setup files from VSCode and Pycharm
 .vscode/
